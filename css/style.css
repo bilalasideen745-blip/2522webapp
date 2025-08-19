@@ -1,0 +1,40 @@
+/* This is how to pull font from your project to code */
+@font-face {
+  font-family: "Productsans-Blacktalic";
+  src:url(../assets/fonts/ProductSans-BlackItalic.ttf) format('turetype') ;
+}
+
+@font-face {
+  font-family: "Productsans-Italic";
+  src:url(../assets/fonts/ProductSans-Italic.ttf) format('turetype') ;
+}
+
+
+.custom_title{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.magic_box {
+  width: 180px;
+  height: 180px;
+  background-color: aquamarine;
+}
+
+
+.magic_box:hover {
+  background-color: blue;
+  transition: 1s;
+  cursor: pointer;
+}
+
+.card1 {
+  width: 120px;
+  height: auto;
+  padding: auto;
+  border: 100;
+  background-color: blue;
+  border-radius: auto;
+  font-size: medium;
+
+
+}
